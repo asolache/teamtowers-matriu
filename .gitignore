@@ -1,0 +1,23 @@
+# Build outputs
+html/curriculum-data.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Sensitive
+.env
+.env.local
+*.secret
